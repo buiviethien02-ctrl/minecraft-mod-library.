@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f7fb">
+<title>Minecraft Mod Library</title>
+<style>
+:root{--bg:#f5f7fb;--card:#fff;--ink:#172033;--muted:#6b7280;--line:#e7eaf0;--green:#248653;--green2:#e8f6ee;--shadow:0 12px 35px #26344d0d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,Segoe UI,Arial,sans-serif}
+.wrap{max-width:1050px;margin:auto;padding:28px 22px 60px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:34px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:18px}.logo{width:42px;height:42px;border-radius:13px;background:#e6f5ec;color:var(--green);display:grid;place-items:center;font-size:22px}
+.pill{background:#e9f7ef;color:#217747;border:1px solid #d5efdf;padding:6px 11px;border-radius:99px;font-size:12px;font-weight:700}
+.hero{background:linear-gradient(120deg,#fff 0%,#f0f8f3 100%);border:1px solid var(--line);border-radius:24px;padding:36px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.eyebrow{color:var(--green);font-weight:800;text-transform:uppercase;letter-spacing:.1em;font-size:11px}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.08;margin:12px 0}.sub{color:var(--muted);max-width:620px}
+.tags{display:flex;flex-wrap:wrap;gap:9px;margin:20px 0 25px}.tag{background:#fff;border:1px solid var(--line);padding:7px 11px;border-radius:10px;font-size:13px;font-weight:650}
+.actions{display:flex;flex-wrap:wrap;gap:10px}.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:0;border-radius:11px;padding:12px 17px;font-weight:750;cursor:pointer;font-size:14px}.primary{background:var(--green);color:white}.secondary{background:white;color:var(--ink);border:1px solid var(--line)}
+.notice{margin-top:18px;color:#657084;font-size:12px}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:30px 0 14px}.section-head h2{margin:0;font-size:20px}.section-head p{margin:3px 0 0;color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:19px;box-shadow:var(--shadow)}
+.card .ico{font-size:23px;margin-bottom:8px}.card h3{margin:0 0 5px;font-size:16px}.card p{margin:0;color:var(--muted);font-size:13px}
+.download-card{display:flex;align-items:center;justify-content:space-between;gap:18px}.download-card .btn{white-space:nowrap}
+footer{margin-top:35px;text-align:center;color:#8992a2;font-size:12px}
+@media(max-width:720px){.wrap{padding:18px 14px 40px}.hero{padding:25px 20px}.grid{grid-template-columns:1fr}.download-card{align-items:flex-start;flex-direction:column}header{margin-bottom:20px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand"><div class="logo">▦</div><span>Minecraft Mod Library</span></div>
+  <span class="pill">PERSONAL LIBRARY</span>
+</header>
+<main>
+<section class="hero">
+  <div class="eyebrow">Your Minecraft collection</div>
+  <h1>Modpack của bạn,<br>ở bất cứ đâu.</h1>
+  <p class="sub">Thư viện lưu trữ bộ cài Minecraft cá nhân. Mở trang web tại tiệm net, tải modpack và tiếp tục cuộc chơi mà không phải tìm từng mod.</p>
+  <div class="tags"><span class="tag">Minecraft 1.21.11</span><span class="tag">Fabric</span><span class="tag">Full profile</span><span class="tag">ZIP archive</span></div>
+  <div class="actions">
+    <a class="btn primary" id="download" href="#" target="_blank" rel="noopener">↓ Tải full modpack</a>
+    <a class="btn secondary" href="#contents">Xem nội dung bộ cài</a>
+  </div>
+  <div class="notice" id="status">Chưa thêm liên kết tải. Xem README để kết nối file ZIP của bạn.</div>
+</section>
+<div class="section-head" id="contents"><div><h2>Bên trong modpack</h2><p>Các thành phần được đóng gói cùng nhau.</p></div></div>
+<section class="grid">
+  <article class="card"><div class="ico">🧩</div><h3>Mods</h3><p>Các mod Fabric và thư viện phụ thuộc tương ứng.</p></article>
+  <article class="card"><div class="ico">⚙️</div><h3>Config</h3><p>Cấu hình mod, thiết lập đã tinh chỉnh.</p></article>
+  <article class="card"><div class="ico">✨</div><h3>Shader & Resource packs</h3><p>Các gói đồ họa và tài nguyên tùy chỉnh.</p></article>
+  <article class="card"><div class="ico">🎮</div><h3>Options</h3><p>Thiết lập điều khiển và đồ họa nếu muốn lưu.</p></article>
+  <article class="card"><div class="ico">📁</div><h3>Instance metadata</h3><p>Ghi chú phiên bản Minecraft, Fabric Loader và Java cần dùng.</p></article>
+  <article class="card"><div class="ico">🛡️</div><h3>Backup</h3><p>Giữ một bản ZIP dự phòng để tránh mất bộ mod.</p></article>
+</section>
+<div class="section-head"><div><h2>Tải nhanh</h2><p>Một liên kết duy nhất cho toàn bộ bộ cài.</p></div></div>
+<section class="card download-card">
+  <div><h3 style="margin:0 0 4px">Minecraft 1.21.11 · Fabric</h3><p style="margin:0;color:var(--muted);font-size:13px">Full modpack ZIP · Cập nhật liên kết trong file index.html</p></div>
+  <a class="btn primary" id="download2" href="#" target="_blank" rel="noopener">Tải xuống</a>
+</section>
+</main>
+<footer>Personal Minecraft Mod Library · Không liên kết với Mojang hoặc Microsoft.</footer>
+</div>
+<script>
+/* DÁN LINK TẢI ZIP CÔNG KHAI CỦA BẠN VÀO GIỮA HAI DẤU NHÁY.
+   Ví dụ: https://drive.google.com/uc?export=download&id=YOUR_FILE_ID */
+const MODPACK_URL = "";
+const links = [document.getElementById("download"), document.getElementById("download2")];
+if (MODPACK_URL.trim()) {
+  links.forEach(a => a.href = MODPACK_URL);
+  document.getElementById("status").textContent = "Liên kết modpack đã được cấu hình.";
+} else {
+  links.forEach(a => a.addEventListener("click", e => {
+    e.preventDefault();
+    alert("Chưa cấu hình link tải. Hãy làm theo README.txt để thêm ZIP modpack.");
+  }));
+}
+</script>
+</body>
+</html>
